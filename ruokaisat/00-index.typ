@@ -94,6 +94,10 @@ Tämän osion alla on ruokaisia ohjeita, joiden ruoat voisivat olla vaikka pää
 
 #pagebreak(weak: true)
 
+#include "pinaattilettu.typ"
+
+#pagebreak(weak: true)
+
 #include "possupihvit.typ"
 
 #pagebreak(weak: true)
