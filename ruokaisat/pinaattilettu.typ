@@ -28,7 +28,7 @@
   [
     // Vaihda kuvan polku ja kuvateksti. Lisää tarvittaessa uusia figure-lohkoja.
     #figure(
-      image("media/pinaattilettu.png", width: 100%, alt: "Katrinplommon"),
+      image("media/pinaattilettu.jpg", width: 100%, alt: "Katrinplommon"),
       caption: [Placeholder-kuva :--D Lisätkää joskus oikea],
       numbering: none,
     )
