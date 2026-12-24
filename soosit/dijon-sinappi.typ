@@ -2,7 +2,7 @@
 
 Sinapinsiemeniä oli yllättävän vaikeaa löytää. Lopulta nitä löytyi aasiakaupasta.
 
-Reseptin sinappin on kovin voimakasta.
+Reseptin sinappi on kovin voimakasta eli sen maistaminen maustamista varten on vaikeaa.
 
 #grid(
   columns: (1.2fr, 1fr),
