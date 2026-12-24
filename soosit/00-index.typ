@@ -15,4 +15,8 @@ Tämän otsikon alle erinäisiä sooseja.
 
 #pagebreak(weak: true)
 
+#include "dijon-sinappi.typ"
+
+#pagebreak(weak: true)
+
 #include "texaspete-klooni.typ"
